@@ -1,0 +1,283 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sarvagya 2.0 | Disaster Rescue Robotics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- THREE.JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Orbitron',sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:#fff;
+      overflow-x:hidden;
+    }
+
+    canvas{
+      position:fixed;
+      top:0;
+      left:0;
+      z-index:-1;
+    }
+
+    header{
+      position:fixed;
+      top:0;
+      width:100%;
+      padding:20px 60px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:rgba(0,0,0,0.6);
+      backdrop-filter:blur(10px);
+      z-index:10;
+    }
+
+    header h1{
+      color:#00e5ff;
+      letter-spacing:2px;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      margin-left:30px;
+      font-size:14px;
+    }
+
+    nav a:hover{ color:#00e5ff; }
+
+    .hero{
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h2{
+      font-size:58px;
+      color:#00e5ff;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:900px;
+      margin:auto;
+      line-height:1.8;
+      opacity:0.9;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:40px;
+      padding:15px 45px;
+      border-radius:40px;
+      background:#00e5ff;
+      color:#000;
+      font-weight:600;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .btn:hover{ transform:scale(1.08); }
+
+    section{
+      padding:120px 80px;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .title h3{
+      font-size:40px;
+      color:#00e5ff;
+    }
+
+    /* DROPDOWN FEATURES */
+    details{
+      background:rgba(255,255,255,0.05);
+      margin-bottom:20px;
+      padding:25px;
+      border-radius:20px;
+      cursor:pointer;
+      backdrop-filter:blur(12px);
+    }
+
+    summary{
+      font-size:20px;
+      color:#00e5ff;
+      outline:none;
+    }
+
+    details p{
+      margin-top:15px;
+      line-height:1.7;
+      opacity:0.9;
+    }
+
+    /* GALLERY */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:20px;
+      transition:0.4s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    footer{
+      padding:40px;
+      text-align:center;
+      background:rgba(0,0,0,0.6);
+      margin-top:60px;
+      font-size:14px;
+      opacity:0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>SARVAGYA 2.0</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Technology</a>
+    <a href="#gallery">Operations</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div id="home" class="hero">
+  <div>
+    <h2>Sarvagya 2.0</h2>
+    <p>
+      Sarvagya 2.0 is an intelligent spider-type disaster rescue robot engineered to operate
+      under collapsed buildings after natural or man-made disasters. It assists rescue teams
+      by locating survivors, monitoring hazardous conditions, and enabling communication.
+    </p>
+    <a href="#features" class="btn">Explore Capabilities</a>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="title">
+    <h3>Advanced Capabilities</h3>
+  </div>
+
+  <details>
+    <summary>Wireless Control System</summary>
+    <p>
+      Sarvagya 2.0 is wirelessly controlled, allowing rescuers to operate the robot from a safe
+      distance. This ensures human safety while navigating unstable debris-filled environments.
+    </p>
+  </details>
+
+  <details>
+    <summary>Live Camera Vision</summary>
+    <p>
+      A high-resolution camera provides real-time visuals from inside collapsed structures,
+      enabling rescuers to locate trapped individuals and assess rescue pathways.
+    </p>
+  </details>
+
+  <details>
+    <summary>GPS-Based Location Tracking</summary>
+    <p>
+      The GPS module continuously tracks the robot’s position, helping rescue teams pinpoint
+      exact locations and coordinate operations efficiently.
+    </p>
+  </details>
+
+  <details>
+    <summary>Poisonous Gas Detection</summary>
+    <p>
+      Integrated gas sensors detect hazardous gases such as CO and other toxic fumes, ensuring
+      the safety of both victims and rescue personnel.
+    </p>
+  </details>
+
+  <details>
+    <summary>Two-Way Communication</summary>
+    <p>
+      Sarvagya 2.0 enables voice communication between rescuers and trapped survivors,
+      providing psychological support and vital information during rescue operations.
+    </p>
+  </details>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="title">
+    <h3>Rescue Operations</h3>
+  </div>
+
+  <div class="gallery">
+    <!-- You can replace these with your AI images -->
+    <img src="images/image.png" alt="Robot under debris">
+    <img src="images/image2.png" alt="Search and rescue">
+    <img src="images/image3.png" alt="Emergency operation">
+  </div>
+</section>
+
+<footer>
+  © 2025 Sarvagya 2.0 | Disaster Rescue Robot 
+  <br>Developed by Tijil
+</footer>
+
+<!-- 3D TECHNOLOGY CIRCLE -->
+<script>
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(75, window.innerWidth/window.innerHeight, 0.1, 1000);
+  const renderer = new THREE.WebGLRenderer({ alpha: true });
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  document.body.appendChild(renderer.domElement);
+
+  const geometry = new THREE.TorusGeometry(6, 0.4, 16, 120);
+  const material = new THREE.MeshBasicMaterial({ color: 0x00e5ff, wireframe: true });
+  const torus = new THREE.Mesh(geometry, material);
+  scene.add(torus);
+
+  camera.position.z = 12;
+
+  function animate(){
+    requestAnimationFrame(animate);
+    torus.rotation.x += 0.004;
+    torus.rotation.y += 0.006;
+    renderer.render(scene, camera);
+  }
+  animate();
+
+  window.addEventListener("resize", ()=>{
+    camera.aspect = window.innerWidth/window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+</script>
+
+</body>
+</html>
